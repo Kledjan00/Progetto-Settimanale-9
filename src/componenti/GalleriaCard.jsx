@@ -1,6 +1,7 @@
 import { Component } from 'react'
-import { Modal } from 'react-bootstrap'
+import { Button, Modal } from 'react-bootstrap'
 import AreaRecensioni from './AreaRecensioni'
+import SchedaFilm from './SchedaFilm'
 
 // una sola locandina
 class MovieCard extends Component {
@@ -37,6 +38,19 @@ class MovieCard extends Component {
             <Modal.Title className="fs-5">{movie.Title}</Modal.Title>
           </Modal.Header>
           <Modal.Body>
+            <SchedaFilm movieId={movie.imdbID} />
+
+            <Button
+              as="a"
+              variant="danger"
+              className="mb-3"
+              href={`https://www.youtube.com/results?search_query=${movie.Title} trailer`}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Guarda il trailer
+            </Button>
+
             <AreaRecensioni movieId={movie.imdbID} />
           </Modal.Body>
         </Modal>

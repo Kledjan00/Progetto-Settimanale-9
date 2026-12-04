@@ -185,3 +185,13 @@ body {
   background-color: #444;
   color: white;
 }
+
+.carosello {
+  margin-bottom: 32px;
+}
+
+.carosello img {
+  display: block;
+  margin: 0 auto;
+  height: 400px;
+}
