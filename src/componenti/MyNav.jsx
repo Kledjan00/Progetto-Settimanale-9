@@ -1,7 +1,7 @@
 import { Container, Form, Nav, Navbar } from 'react-bootstrap'
 import { FaBell, FaSearch, FaUser } from 'react-icons/fa'
 
-// per ora è solo grafica: la ricerca la faccio funzionare nella parte 4
+// per ora è solo grafica: la ricerca la faccio funzionare nel 4 commit dopo che ho mangiato (;
 const MyNav = () => (
   <Navbar expand="lg" className="my-navbar">
     <Container fluid className="px-4">
