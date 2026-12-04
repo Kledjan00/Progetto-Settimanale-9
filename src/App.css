@@ -1,0 +1,121 @@
+body {
+  background-color: #221f1f;
+  color: white;
+}
+
+/* ------- navbar ------- */
+.my-navbar {
+  background-color: #221f1f;
+}
+
+.brand {
+  color: #e50914 !important;
+  font-weight: 900;
+  font-size: 1.6rem;
+}
+
+.my-navbar .nav-link {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.nav-search {
+  display: inline-block;
+  margin-right: 16px;
+}
+
+.nav-search svg {
+  margin-right: 8px;
+}
+
+.nav-search input {
+  display: inline-block;
+  width: 200px;
+}
+
+.nav-icon {
+  display: inline-block;
+  margin-right: 16px;
+  font-size: 0.85rem;
+}
+
+/* ---- riga del titolo ------- */
+.title-bar {
+  margin: 16px 0;
+}
+
+.title-bar h1 {
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0 20px 0 0;
+  font-size: 2rem;
+}
+
+.title-bar .genres {
+  display: inline-block;
+  vertical-align: middle;
+  width: 110px;
+  border-radius: 0;
+}
+
+.view-icons {
+  float: right;
+  font-size: 1.2rem;
+  line-height: 40px;
+}
+
+.view-icons svg {
+  margin-left: 20px;
+}
+
+/* ---------- footer ---------- */
+.my-footer {
+  max-width: 800px;
+  margin: 60px auto 0;
+  padding: 0 16px 16px;
+  color: gray;
+  font-size: 0.8rem;
+}
+
+.social {
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+}
+
+.social svg {
+  margin-right: 20px;
+}
+
+.footer-column {
+  display: inline-block;
+  vertical-align: top;
+  width: calc(100% / 2);
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 768px) {
+  .footer-column {
+    width: calc(100% / 4);
+  }
+}
+
+.footer-column a {
+  color: gray;
+  text-decoration: none;
+  line-height: 2;
+}
+
+.service-code {
+  display: block;
+  margin-bottom: 16px;
+  padding: 6px 10px;
+  border: 1px solid gray;
+  background: none;
+  color: gray;
+}
+
+.service-code:hover {
+  border-color: white;
+  color: white;
+}
