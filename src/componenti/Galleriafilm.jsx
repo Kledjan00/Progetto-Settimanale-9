@@ -15,6 +15,13 @@ class MovieGallery extends Component {
     this.fetchMovies()
   }
 
+  componentDidUpdate(prevProps) {
+    if (prevProps.query !== this.props.query) {
+      this.setState({ movies: [], isLoading: true, errore: null })
+      this.fetchMovies()
+    }
+  }
+
   fetchMovies = async () => {
     try {
       const url = `${OMDB_URL}?apikey=${OMDB_KEY}&s=${this.props.query}`

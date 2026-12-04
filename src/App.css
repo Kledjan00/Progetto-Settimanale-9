@@ -169,7 +169,7 @@ body {
   transition: transform 0.2s;
 }
 
-/* scale parte dal centro, come chiede il prof */
+/* scale parte dal centro */
 .movie-button:hover .movie-poster {
   transform: scale(1.1);
 }
